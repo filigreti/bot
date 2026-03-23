@@ -1,0 +1,26 @@
+# Secrets
+.env
+*.pem
+
+# Trade logs
+trades.json
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local only
+*.png
+olymp_browser_data/
+.claude/
+.playwright-mcp/
+nohup.out
+b64data.txt
+bot_state.json
+autotrader_state.json
